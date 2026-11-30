@@ -1736,6 +1736,64 @@
           "metricoolId": 446312835
         }
       ]
+    },
+    {
+      "type": "weekly-batch-scheduled",
+      "date": "2026-11-30",
+      "range": "2026-12-07 (gap day only)",
+      "note": "Monday run (30 Nov). The full week 30 Nov to 6 Dec was ALREADY scheduled by the 29 Nov Sunday run (previous weekly-batch-scheduled entry; Metricool ids 44631xxxx), verified live and PENDING in Metricool. To avoid double-posting, this run did NOT re-schedule 1 to 6 Dec. Only 7 Dec, the one uncovered day in the next 7, was built and scheduled, extending the queue by a day. TikTok is the single 07:00 today's-sky Reel per day (format test concluded 27 Nov, verdict keep Reels). Photo-led via make_photo.py (sky-dusk for the Reel, people-crowd for the one-in-twelve pillar). brand 7442919, autoPublish true, Africa/Johannesburg. FLAGGED to Daniel: a Sunday run and a Monday run both target the same week and will keep colliding; one should be disabled.",
+      "posts": [
+        {
+          "date": "2026-12-07",
+          "slot": "07:00",
+          "network": "instagram",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "transit": "Moon enters Sagittarius",
+          "media": "reels-photo/2026-12-07.mp4",
+          "metricoolId": 447138761
+        },
+        {
+          "date": "2026-12-07",
+          "slot": "07:00",
+          "network": "facebook",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "transit": "Moon enters Sagittarius",
+          "media": "reels-photo/2026-12-07.mp4",
+          "metricoolId": 447138904
+        },
+        {
+          "date": "2026-12-07",
+          "slot": "07:00",
+          "network": "tiktok",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "transit": "Moon enters Sagittarius",
+          "media": "reels-photo/2026-12-07.mp4",
+          "metricoolId": 447138916
+        },
+        {
+          "date": "2026-12-07",
+          "slot": "18:00",
+          "network": "instagram",
+          "kind": "pillar",
+          "pillar": "one in twelve",
+          "format": "photo card",
+          "media": "pillars-photo/2026-12-07.png",
+          "metricoolId": 447138935
+        },
+        {
+          "date": "2026-12-07",
+          "slot": "18:00",
+          "network": "facebook",
+          "kind": "pillar",
+          "pillar": "one in twelve",
+          "format": "photo card",
+          "media": "pillars-photo/2026-12-07.png",
+          "metricoolId": 447138943
+        }
+      ]
     }
   ],
   "events": [
