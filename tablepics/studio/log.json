@@ -1059,6 +1059,53 @@
     "cover_photo_swaps": "Moot while carousels are drafts.",
     "black_friday": "Offer ends 30 Nov; no December post mentions it."
    }
+  },
+  {
+   "date": "2026-11-30",
+   "type": "batch",
+   "window": "2026-11-30 to 2026-12-14",
+   "run_note": "Scheduled Monday batch, Mon 30 Nov. The previous batch already ran on Sun 29 Nov.",
+   "posts": [],
+   "queued_checked": [
+    {
+     "date": "2026-12-01 18:30",
+     "angle": "weddings-firstdance",
+     "metricool_id": [
+      446302302,
+      446302557
+     ]
+    },
+    {
+     "date": "2026-12-04 18:30",
+     "angle": "weddings-speeches",
+     "metricool_id": [
+      446302567,
+      446302579
+     ]
+    },
+    {
+     "date": "2026-12-08 18:30",
+     "angle": "weddings-cake",
+     "metricool_id": [
+      446302594,
+      446302601
+     ]
+    },
+    {
+     "date": "2026-12-11 18:30",
+     "angle": "weddings-dancefloor",
+     "metricool_id": [
+      446302612,
+      446302631
+     ]
+    }
+   ],
+   "note": "All four Reel slots in the window (Tue 1, Fri 4, Tue 8, Fri 11 Dec, 18:30) are filled with separate Instagram and Facebook Reels, autoPublish true, Instagram isAiGenerated false, Facebook tagged /weddings links. Nothing built, scheduled, changed or pushed apart from this entry. Runbook plan (Reels only since 12 Nov) followed over the task prompt's mention of carousels in other slots.",
+   "open_items": {
+    "weddings_30_days": "Still open: /weddings said 'until 30 days after' on 29 Nov. Live site not readable this run (WebFetch permission timed out), so not rechecked. No post uses it.",
+    "confluence": "Page 18186247 not edited: Daniel has an unpublished draft open from 30 Nov 05:28, and editing could publish it. Organic now table already lists the 1 to 11 Dec Reels.",
+    "black_friday": "Offer and campaign end 30 Nov 23:59. No December post mentions it."
+   }
   }
  ]
 }
