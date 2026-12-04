@@ -1106,6 +1106,153 @@
     "confluence": "Page 18186247 not edited: Daniel has an unpublished draft open from 30 Nov 05:28, and editing could publish it. Organic now table already lists the 1 to 11 Dec Reels.",
     "black_friday": "Offer and campaign end 30 Nov 23:59. No December post mentions it."
    }
+  },
+  {
+   "date": "2026-12-04",
+   "type": "review",
+   "period": "2026-11-28 to 2026-12-04 (scheduled run, Fri 4 Dec about 16:30 SAST). Organic includes the 27 Nov Reel, which published after the 27 Nov review, and the 1 Dec Reel. The 4 Dec Reel publishes at 18:30, after this run.",
+   "numbers": {
+    "organic": [
+     {
+      "date": "2026-11-27 18:30",
+      "angle": "year-end, still time",
+      "hook": "Year-end function next week? There's still time.",
+      "instagram": {
+       "reach": 6,
+       "saves": 0,
+       "shares": 0,
+       "likes": 0,
+       "comments": 0,
+       "reposts": 1,
+       "views": 6,
+       "avg_watch_s": 2.7,
+       "skip_rate_pct": 66.7
+      },
+      "facebook": {
+       "reach": 0,
+       "reactions": 0,
+       "views": 2,
+       "avg_watch_s": 2,
+       "umami_visits": 0
+      }
+     },
+     {
+      "date": "2026-12-01 18:30",
+      "angle": "weddings-firstdance",
+      "hook": "First dance? On 80 phones. Not yours.",
+      "instagram": {
+       "reach": 5,
+       "saves": 0,
+       "shares": 0,
+       "likes": 0,
+       "comments": 0,
+       "reposts": 1,
+       "views": 5,
+       "avg_watch_s": 4.4,
+       "skip_rate_pct": 60.0
+      },
+      "facebook": {
+       "reach": 0,
+       "reactions": 1,
+       "views": 3,
+       "avg_watch_s": 11,
+       "umami_visits": 1
+      }
+     }
+    ],
+    "organic_note": "Metricool reports Facebook Reel reach as 0 although it shows views and a like; its Facebook Reels data has no shares or link clicks, so Umami utm_content is used for clicks. Instagram reach is not 0, so no app numbers were needed.",
+    "umami": {
+     "visitors": 82,
+     "visits": 85,
+     "pageviews": 121,
+     "bounce_rate_pct": 28.2,
+     "avg_visit_s": 10,
+     "previous_week_visitors": 231,
+     "channels": {
+      "paid_ads": 66,
+      "direct": 13,
+      "organic_social": 2,
+      "organic_search": 1
+     },
+     "utm_source": {
+      "meta": 66,
+      "facebook": 1,
+      "ig": 1
+     },
+     "utm_content_ads": {
+      "bf-phones-demo": 26,
+      "bf-noapp-event": 20,
+      "bf-phones-event": 20
+     },
+     "organic_facebook_tablepics_organic": {
+      "2026-12-01_reel": 1
+     },
+     "other_utm_content": {
+      "link_in_bio": 1
+     },
+     "funnel": {
+      "choose-tier": 0,
+      "order-start": 1,
+      "order-submit": 1,
+      "payment-cancelled": 0,
+      "paid": 0
+     },
+     "funnel_note": "First order-submit on record: Full tier, Wed 3 Dec 07:49 SAST, one session on an iPad in the Facebook in-app browser, Johannesburg, landed on / with no UTM or referrer, started and submitted the form in 40 s. A Full-tier coupon was issued and redeemed through the operator route at 10:14 to 10:16 the same morning. No paid event. Whether this was a real customer and whether the coupon went to them is for Daniel to confirm."
+    },
+    "meta_ads_week": {
+     "spend": "R161.85",
+     "landing_page_views": 59,
+     "cost_per_lpv": "R2.74",
+     "note": "All spend 28 to 30 Nov; the campaign ended 30 Nov 23:59 and nothing has spent since. No TablePics ad has run from 1 Dec.",
+     "ads": [
+      {
+       "ad": "Black Friday | Phones Reel | B Sample album",
+       "id": "120251176332440507",
+       "spend": "R68.26",
+       "lpv": 24,
+       "cost_per_lpv": "R2.84",
+       "ctr_all": "2.37%"
+      },
+      {
+       "ad": "Black Friday | Phones Reel | A Event page",
+       "id": "120251176331210507",
+       "spend": "R40.39",
+       "lpv": 19,
+       "cost_per_lpv": "R2.13",
+       "ctr_all": "2.53%"
+      },
+      {
+       "ad": "Black Friday | No app | A Event page",
+       "id": "120251176330740507",
+       "spend": "R40.29",
+       "lpv": 15,
+       "cost_per_lpv": "R2.69",
+       "ctr_all": "4.92%"
+      },
+      {
+       "ad": "Black Friday | No app | B Sample album",
+       "id": "120251176332230507",
+       "spend": "R12.91",
+       "lpv": 1,
+       "cost_per_lpv": "R12.91",
+       "ctr_all": "2.15%"
+      }
+     ]
+    },
+    "campaign_to_date": {
+     "spend": "about R1,135 (R973.18 to 27 Nov plus R161.85), under the planned R1,180",
+     "ended": "2026-11-30 23:59"
+    }
+   },
+   "ranking_saves_plus_shares_per_reach": "Tied at 0 for both Reels (0 saves, 0 shares; one Instagram repost each). Read on hold, skip rate and clicks instead.",
+   "best_hook": "1 Dec 'First dance? On 80 phones. Not yours.': longest Instagram hold yet (4.4 s), lowest skip rate (60%), 11 s average watch on Facebook, a Facebook like and the only organic Facebook visit of the week. It names one moment of the night and the loss right after it.",
+   "weakest_hook": "27 Nov 'Year-end function next week? There's still time.': 2.7 s hold and the highest skip rate (66.7%). It reassures about a deadline instead of naming a problem, so nothing makes a stranger stop.",
+   "change": "Monday's wedding Reels keep the moment-and-problem hook and add one share line in the last scene and the caption, aimed at the person planning with them, for example 'Send this to your maid of honour.' Shares have been 0 on every post, and a direct ask is the cheapest test.",
+   "ad_proposal": "For Daniel to approve, not made: no TablePics ad has run since 30 Nov and weddings were due the next budget from 1 Dec. Proposal: a weddings traffic campaign to /weddings with the First dance Reel (best organic hold) and the Phones Reel angle, about R30 a day for 14 days, tagged utm_campaign tablepics_weddings_dec26. Phones Reel on the event page was the cheapest landing page view this week (R2.13); No app on the sample album barely delivered (1 view).",
+   "notes": [
+    "Report only: nothing posted, scheduled, sent or changed in Metricool or Meta Ads.",
+    "Confluence page 18186247 not edited: Daniel's unpublished draft from 30 Nov 05:28 is still open, and editing could publish it. The Results log row for this review is still to add."
+   ]
   }
  ]
 }
