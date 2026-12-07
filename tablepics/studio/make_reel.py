@@ -94,6 +94,7 @@ html,body{{margin:0;width:1080px;height:1920px;overflow:hidden;background:{NIGHT
 .price{{display:inline-block;margin-top:46px;background:{FL};color:{NIGHT};font-family:B;font-weight:800;font-size:52px;padding:20px 40px;border-radius:999px}}
 .note{{font-size:40px;color:rgba(245,243,238,.75);margin-top:30px}}
 .url{{font-family:B;font-weight:800;font-size:64px;margin-top:56px}}
+.share{{font-size:44px;color:{FL};margin-top:40px}}
 </style></head><body><div class="v">
 
 <div class="sc q1">
@@ -141,6 +142,7 @@ html,body{{margin:0;width:1080px;height:1920px;overflow:hidden;background:{NIGHT
     <div><div class="price a" style="--d:11.4s">{spec.get("price","From R299, paid once")}</div></div>
     <div class="note a" style="--d:11.6s">No fee for each guest. No app.</div>
     <div class="url a" style="--d:11.8s">tablepics.com</div>
+    {f'<div class="share a" style="--d:12.1s">{spec["share"]}</div>' if spec.get("share") else ""}
   </div>
 </div>
 
