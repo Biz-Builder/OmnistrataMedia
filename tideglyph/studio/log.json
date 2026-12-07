@@ -1822,6 +1822,314 @@
       "crossBrandLesson": "Candidate cross-brand lesson (offered to Daniel): a paid ad set with a fixed end date completes silently while the parent campaign still shows ACTIVE, so spend and traffic stop without any alert. Tideglyph's ads ended 25 Nov and nobody noticed for over a week. Every brand's Friday review should assert that live campaigns are actually delivering (nonzero impressions in the last 24 to 48 hours), not only that budgets are not overspent. Pairs with last week's organic version (assert posts exist for the coming 7 days). Offered, not yet filed.",
       "note": "Review-only; no public changes. Connectors (Metricool, Meta Ads, GitHub) worked; Umami blocked only by the missing device bridge in a scheduled run. Two separate weekly batch runs (Sunday 29 Nov and Monday 30 Nov) targeted the same week and were flagged to Daniel to disable one.",
       "runType": "scheduled-cloud-review"
+    },
+    {
+      "type": "weekly-batch-scheduled",
+      "date": "2026-12-07",
+      "range": "2026-12-08 to 2026-12-13",
+      "note": "Weekly batch for Dec 8-13 (6 days). Dec 7 already covered by the 30 Nov run, so filled only the genuine gaps. TikTok format test concluded 27 Nov (verdict keep Reels); TikTok gets the single 07:00 sky Reel per day. Pillars rotated 2-7 (what the free chart shows, no birth time, privacy, the journal, rising-sign explainer, Sagittarius spotlight). All autoPublish true, brand 7442919.",
+      "posts": [
+        {
+          "date": "2026-12-08",
+          "slot": "07:00",
+          "network": "instagram",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-08.mp4",
+          "transit": "Mercury square Mars",
+          "metricoolId": 457165250
+        },
+        {
+          "date": "2026-12-08",
+          "slot": "07:00",
+          "network": "facebook",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-08.mp4",
+          "transit": "Mercury square Mars",
+          "metricoolId": 457165260
+        },
+        {
+          "date": "2026-12-08",
+          "slot": "07:00",
+          "network": "tiktok",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-08.mp4",
+          "transit": "Mercury square Mars",
+          "metricoolId": 457165266
+        },
+        {
+          "date": "2026-12-08",
+          "slot": "18:00",
+          "network": "instagram",
+          "kind": "pillar",
+          "pillar": "what the free chart shows",
+          "format": "photo card",
+          "media": "pillars-photo/2026-12-08.png",
+          "metricoolId": 457165281
+        },
+        {
+          "date": "2026-12-08",
+          "slot": "18:00",
+          "network": "facebook",
+          "kind": "pillar",
+          "pillar": "what the free chart shows",
+          "format": "photo card",
+          "media": "pillars-photo/2026-12-08.png",
+          "metricoolId": 457165291
+        },
+        {
+          "date": "2026-12-09",
+          "slot": "07:00",
+          "network": "instagram",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-09.mp4",
+          "transit": "New moon in Sagittarius",
+          "metricoolId": 457166134
+        },
+        {
+          "date": "2026-12-09",
+          "slot": "07:00",
+          "network": "facebook",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-09.mp4",
+          "transit": "New moon in Sagittarius",
+          "metricoolId": 457166143
+        },
+        {
+          "date": "2026-12-09",
+          "slot": "07:00",
+          "network": "tiktok",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-09.mp4",
+          "transit": "New moon in Sagittarius",
+          "metricoolId": 457166154
+        },
+        {
+          "date": "2026-12-09",
+          "slot": "18:00",
+          "network": "instagram",
+          "kind": "pillar",
+          "pillar": "don't know your birth time",
+          "format": "photo card",
+          "media": "pillars-photo/2026-12-09.png",
+          "metricoolId": 457166173
+        },
+        {
+          "date": "2026-12-09",
+          "slot": "18:00",
+          "network": "facebook",
+          "kind": "pillar",
+          "pillar": "don't know your birth time",
+          "format": "photo card",
+          "media": "pillars-photo/2026-12-09.png",
+          "metricoolId": 457166185
+        },
+        {
+          "date": "2026-12-10",
+          "slot": "07:00",
+          "network": "instagram",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-10.mp4",
+          "transit": "Moon enters Capricorn",
+          "metricoolId": 457166193
+        },
+        {
+          "date": "2026-12-10",
+          "slot": "07:00",
+          "network": "facebook",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-10.mp4",
+          "transit": "Moon enters Capricorn",
+          "metricoolId": 457166205
+        },
+        {
+          "date": "2026-12-10",
+          "slot": "07:00",
+          "network": "tiktok",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-10.mp4",
+          "transit": "Moon enters Capricorn",
+          "metricoolId": 457166215
+        },
+        {
+          "date": "2026-12-10",
+          "slot": "18:00",
+          "network": "instagram",
+          "kind": "pillar",
+          "pillar": "privacy",
+          "format": "photo card",
+          "media": "pillars-photo/2026-12-10.png",
+          "metricoolId": 457166225
+        },
+        {
+          "date": "2026-12-10",
+          "slot": "18:00",
+          "network": "facebook",
+          "kind": "pillar",
+          "pillar": "privacy",
+          "format": "photo card",
+          "media": "pillars-photo/2026-12-10.png",
+          "metricoolId": 457166238
+        },
+        {
+          "date": "2026-12-11",
+          "slot": "07:00",
+          "network": "instagram",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-11.mp4",
+          "transit": "Venus sextile Mars",
+          "metricoolId": 457167022
+        },
+        {
+          "date": "2026-12-11",
+          "slot": "07:00",
+          "network": "facebook",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-11.mp4",
+          "transit": "Venus sextile Mars",
+          "metricoolId": 457167057
+        },
+        {
+          "date": "2026-12-11",
+          "slot": "07:00",
+          "network": "tiktok",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-11.mp4",
+          "transit": "Venus sextile Mars",
+          "metricoolId": 457167079
+        },
+        {
+          "date": "2026-12-11",
+          "slot": "18:00",
+          "network": "instagram",
+          "kind": "pillar",
+          "pillar": "the journal",
+          "format": "photo card",
+          "media": "pillars-photo/2026-12-11.png",
+          "metricoolId": 457167097
+        },
+        {
+          "date": "2026-12-11",
+          "slot": "18:00",
+          "network": "facebook",
+          "kind": "pillar",
+          "pillar": "the journal",
+          "format": "photo card",
+          "media": "pillars-photo/2026-12-11.png",
+          "metricoolId": 457167108
+        },
+        {
+          "date": "2026-12-12",
+          "slot": "07:00",
+          "network": "instagram",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-12.mp4",
+          "transit": "Venus sextile Mars",
+          "metricoolId": 457167127
+        },
+        {
+          "date": "2026-12-12",
+          "slot": "07:00",
+          "network": "facebook",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-12.mp4",
+          "transit": "Venus sextile Mars",
+          "metricoolId": 457167141
+        },
+        {
+          "date": "2026-12-12",
+          "slot": "07:00",
+          "network": "tiktok",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-12.mp4",
+          "transit": "Venus sextile Mars",
+          "metricoolId": 457167152
+        },
+        {
+          "date": "2026-12-12",
+          "slot": "18:00",
+          "network": "instagram",
+          "kind": "pillar",
+          "pillar": "a plain explainer (rising sign)",
+          "format": "photo card",
+          "media": "pillars-photo/2026-12-12.png",
+          "metricoolId": 457167171
+        },
+        {
+          "date": "2026-12-12",
+          "slot": "18:00",
+          "network": "facebook",
+          "kind": "pillar",
+          "pillar": "a plain explainer (rising sign)",
+          "format": "photo card",
+          "media": "pillars-photo/2026-12-12.png",
+          "metricoolId": 457167181
+        },
+        {
+          "date": "2026-12-13",
+          "slot": "07:00",
+          "network": "instagram",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-13.mp4",
+          "transit": "Moon enters Aquarius",
+          "metricoolId": 457167204
+        },
+        {
+          "date": "2026-12-13",
+          "slot": "07:00",
+          "network": "facebook",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-13.mp4",
+          "transit": "Moon enters Aquarius",
+          "metricoolId": 457167212
+        },
+        {
+          "date": "2026-12-13",
+          "slot": "07:00",
+          "network": "tiktok",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-13.mp4",
+          "transit": "Moon enters Aquarius",
+          "metricoolId": 457167227
+        },
+        {
+          "date": "2026-12-13",
+          "slot": "18:00",
+          "network": "instagram",
+          "kind": "pillar",
+          "pillar": "sign spotlight (Sagittarius)",
+          "format": "photo card",
+          "media": "pillars-photo/2026-12-13.png",
+          "metricoolId": 457167241
+        },
+        {
+          "date": "2026-12-13",
+          "slot": "18:00",
+          "network": "facebook",
+          "kind": "pillar",
+          "pillar": "sign spotlight (Sagittarius)",
+          "format": "photo card",
+          "media": "pillars-photo/2026-12-13.png",
+          "metricoolId": 457167254
+        }
+      ]
     }
   ],
   "events": [
