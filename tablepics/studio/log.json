@@ -1253,6 +1253,82 @@
     "Report only: nothing posted, scheduled, sent or changed in Metricool or Meta Ads.",
     "Confluence page 18186247 not edited: Daniel's unpublished draft from 30 Nov 05:28 is still open, and editing could publish it. The Results log row for this review is still to add."
    ]
+  },
+  {
+   "date": "2026-12-07",
+   "type": "batch",
+   "window": "2026-12-07 to 2026-12-21",
+   "run_note": "Scheduled Monday batch, Mon 7 Dec about 07:30 SAST.",
+   "posts": [
+    {
+     "date": "2026-12-15 18:30",
+     "network": "instagram",
+     "kind": "reel",
+     "angle": "weddings-guestbook",
+     "hook": "Guest book? Signed once. Then boxed.",
+     "media": "https://raw.githubusercontent.com/Biz-Builder/OmnistrataMedia/main/tablepics/reels/2026-12-15-weddings-guestbook.mp4",
+     "metricool_id": 457224196,
+     "status": "draft"
+    },
+    {
+     "date": "2026-12-15 18:30",
+     "network": "facebook",
+     "kind": "reel",
+     "angle": "weddings-guestbook",
+     "hook": "Guest book? Signed once. Then boxed.",
+     "media": "https://raw.githubusercontent.com/Biz-Builder/OmnistrataMedia/main/tablepics/reels/2026-12-15-weddings-guestbook.mp4",
+     "metricool_id": 457224227,
+     "status": "draft",
+     "link": "https://tablepics.co.za/weddings?utm_source=facebook&utm_medium=organic_social&utm_campaign=tablepics_organic&utm_content=2026-12-15_reel"
+    },
+    {
+     "date": "2026-12-18 18:30",
+     "network": "instagram",
+     "kind": "reel",
+     "angle": "weddings-toast",
+     "hook": "Uncle's toast? On his phone. Not yours.",
+     "media": "https://raw.githubusercontent.com/Biz-Builder/OmnistrataMedia/main/tablepics/reels/2026-12-18-weddings-toast.mp4",
+     "metricool_id": 457224243,
+     "status": "draft"
+    },
+    {
+     "date": "2026-12-18 18:30",
+     "network": "facebook",
+     "kind": "reel",
+     "angle": "weddings-toast",
+     "hook": "Uncle's toast? On his phone. Not yours.",
+     "media": "https://raw.githubusercontent.com/Biz-Builder/OmnistrataMedia/main/tablepics/reels/2026-12-18-weddings-toast.mp4",
+     "metricool_id": 457224264,
+     "status": "draft",
+     "link": "https://tablepics.co.za/weddings?utm_source=facebook&utm_medium=organic_social&utm_campaign=tablepics_organic&utm_content=2026-12-18_reel"
+    }
+   ],
+   "queued_checked": [
+    {
+     "date": "2026-12-08 18:30",
+     "angle": "weddings-cake",
+     "metricool_id": [
+      446302594,
+      446302601
+     ]
+    },
+    {
+     "date": "2026-12-11 18:30",
+     "angle": "weddings-dancefloor",
+     "metricool_id": [
+      446302612,
+      446302631
+     ]
+    }
+   ],
+   "friday_change_applied": "Share line added to the last Reel scene and to both captions (maid of honour on 15 Dec, the one you're marrying on 18 Dec). make_reel.py takes an optional 'share' field.",
+   "note": "All four new posts are Metricool drafts, not scheduled: tablepics.co.za could not be read this run (proxy 403 on curl, WebFetch permission timed out), so claims could not be matched to the live site (runbook fixed facts, task rule 5). Claims reuse the wording of the queued 8 and 11 Dec posts. QR decodes to https://tablepics.com on both Reels; raw URLs returned 200. Instagram isAiGenerated false. Runbook plan (Reels only since 12 Nov) followed over the task prompt's mention of carousels in other slots.",
+   "open_items": {
+    "live_site": "Still unreadable from the cloud run. Ask Daniel to allow tablepics.co.za for WebFetch or the proxy.",
+    "weddings_30_days": "Not rechecked (site unreadable). No post uses it.",
+    "confluence": "Page 18186247 not edited this run; earlier runs held off because of Daniel's unpublished draft from 30 Nov.",
+    "ad_proposal": "4 Dec review's weddings campaign proposal still awaits Daniel; nothing changed in Meta Ads."
+   }
   }
  ]
 }
