@@ -1329,6 +1329,122 @@
     "confluence": "Page 18186247 not edited this run; earlier runs held off because of Daniel's unpublished draft from 30 Nov.",
     "ad_proposal": "4 Dec review's weddings campaign proposal still awaits Daniel; nothing changed in Meta Ads."
    }
+  },
+  {
+   "date": "2026-12-11",
+   "type": "review",
+   "period": "2026-12-05 to 2026-12-11 (scheduled run, Fri 11 Dec). Organic covers the 4 Dec Reel (published after the 4 Dec review) and the 8 Dec Reel. The 11 Dec Reel publishes at 18:30, after this run.",
+   "numbers": {
+    "organic": [
+     {
+      "date": "2026-12-04 18:30",
+      "angle": "weddings-speeches",
+      "hook": "The speeches? Lost in group chats.",
+      "instagram": {
+       "reach": 3,
+       "saves": 0,
+       "shares": 0,
+       "likes": 0,
+       "comments": 0,
+       "reposts": 0,
+       "views": 4,
+       "avg_watch_s": 4.8,
+       "skip_rate_pct": 100.0
+      },
+      "facebook": {
+       "reach": 0,
+       "reactions": 0,
+       "actions": 0,
+       "views": 2,
+       "avg_watch_s": 5,
+       "umami_visits": 0
+      }
+     },
+     {
+      "date": "2026-12-08 18:30",
+      "angle": "weddings-cake",
+      "hook": "Cake cutting? Twenty angles you'll never see.",
+      "instagram": {
+       "reach": 2,
+       "saves": 0,
+       "shares": 0,
+       "likes": 0,
+       "comments": 0,
+       "reposts": 1,
+       "views": 4,
+       "avg_watch_s": 5.2,
+       "skip_rate_pct": 33.3
+      },
+      "facebook": {
+       "reach": 0,
+       "reactions": 0,
+       "actions": 0,
+       "views": 2,
+       "avg_watch_s": 6,
+       "umami_visits": 0
+      }
+     }
+    ],
+    "organic_note": "Instagram reach is not 0 (2 and 3), so no app numbers were needed. Metricool again shows Facebook Reel reach 0 with views; its Facebook Reels data has no shares or link clicks, so Umami utm_content is used for clicks (0 this week).",
+    "umami": {
+     "visitors": 164,
+     "visits": 251,
+     "pageviews": 546,
+     "bounce_rate_pct": 5.6,
+     "avg_visit_s": 139,
+     "previous_week_visitors": 85,
+     "channels": {
+      "direct": 163,
+      "organic_social": 1
+     },
+     "utm_source": {
+      "email": 2
+     },
+     "ad_visits_utm_source_meta": 0,
+     "organic_facebook_tablepics_organic": {},
+     "utm_content": {},
+     "funnel": {
+      "choose-tier": 0,
+      "order-start": 0,
+      "order-submit": 0,
+      "payment-cancelled": 0,
+      "paid": 0
+     },
+     "other_events": {
+      "reservation-confirmed": 1,
+      "coupon-issued": 1,
+      "album-closed": 1,
+      "upload-start": 32,
+      "upload-done": 28,
+      "upload-failed": 5,
+      "request-failed": 67,
+      "script-error": 40,
+      "rage-click": 68
+     },
+     "note": "The visitor jump is product use, not marketing: 102 views of the guest page /s/:token and 45 of /e/:token, mostly Durban and the KZN south coast. One album closed 8 Dec 03:00 SAST with 7 guests and 370 uploads. One reservation confirmed 8 Dec (laptop, US IP). request-failed mostly on organiser bulk upload (23), event settings (18) and upload delete (10); 5 guest uploads failed (3 image, 2 video). Product health, for Daniel and Alex."
+    },
+    "meta_ads_week": {
+     "spend": "R0.00",
+     "landing_page_views": 0,
+     "cost_per_lpv": "n/a",
+     "ctr": "n/a",
+     "note": "No TP ad delivered 5 to 11 Dec. All TP ads paused or campaign paused since the Black Friday campaign ended 30 Nov."
+    }
+   },
+   "ranking_saves_plus_shares_per_reach": "Tied at 0 for both Reels (0 saves, 0 shares on reach of 2 and 3). Third week in a row at 0. Read on hold and skip rate instead; the sample is tiny.",
+   "best_hook": "8 Dec 'Cake cutting? Twenty angles you'll never see.': lowest skip rate yet (33%), longest Instagram hold (5.2 s), a repost, 6 s on Facebook. A moment everyone pictures plus a number.",
+   "weakest_hook": "4 Dec 'The speeches? Lost in group chats.': 100% skipped in the first 3 seconds. 'Speeches' is a sound, not a picture, and there is no number or stake.",
+   "pattern": "Hooks with a count held best two weeks running: Cake 'Twenty angles' 33% skip, First dance '80 phones' 60%, against Year-end 'still time' 67% and Speeches 100%.",
+   "change": "Every hook in Monday's batch names a visual moment and a count of phones or angles (for example 'Bouquet toss? Fifteen phones. None send it.').",
+   "ad_proposal": "Unchanged, for Daniel to approve: the 4 Dec weddings traffic proposal (First dance and Phones Reel to /weddings, about R30 a day for 14 days, utm_campaign tablepics_weddings_dec26). Nothing has spent since 30 Nov.",
+   "flags": [
+    "The 15 and 18 Dec Reels are still Metricool drafts and will not publish unless Daniel approves them.",
+    "Product errors during a live event (request-failed 67, upload-failed 5)."
+   ],
+   "notes": [
+    "Report only: nothing posted, scheduled, sent or changed in Metricool or Meta Ads.",
+    "Confluence page 18186247 not edited this run (earlier runs held off because of Daniel's unpublished draft); Results log row still to add."
+   ]
   }
  ]
 }
