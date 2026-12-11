@@ -2130,6 +2130,34 @@
           "metricoolId": 457167254
         }
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "type": "review",
+      "week": "2026-12-05 to 2026-12-11",
+      "networks": [
+        "facebook",
+        "instagram",
+        "tiktok"
+      ],
+      "status": "Week 9 Friday review. Review-only run: nothing posted, scheduled or changed; no ad, budget or campaign touched. Metricool, Meta Ads and GitHub connectors worked. Umami not reachable (website analytics live on Daniel's computer, no device bridge in a scheduled cloud run). MailerLite still not wired to a Tideglyph list (connector sits on the shared OmniStrata account), so email metrics skipped per method. No numbers invented.",
+      "keyFinding": "Two things. (1) ORGANIC HEALTHY AND POSTING CONTINUOUS: the Dec 7 batch covered Dec 8-13, posts ran every day Dec 5-11 on all three networks, and Dec 11-13 are scheduled/pending - no gaps this week. IG sky-Reel reach recovered further (avg 34, high of 55 vs a 21 max last week). (2) PAID TRAFFIC STILL OFF, now 16 days. The only Tideglyph Meta campaign 'TG | Big three | Traffic | Nov 2026' is now PAUSED (last week it still showed an ACTIVE label; now explicitly paused): R0 spend, 0 impressions, 0 landing-page views this week, budget_remaining R71, ad set ended 25 Nov. The runbook treats Meta ads as the main /chart traffic source (about 120 visitors a day), so paid traffic has been dark since 25 Nov. Needs Daniel to relaunch or extend.",
+      "numbers": {
+        "instagram": "6 sky Reels (07:00) Dec 5-10 (Dec 11 too fresh). Reach / views: 6 Dec Scorpio 55/66, 7 Dec Sag-Moon 49/55, 9 Dec new-moon 46/54, 5 Dec Libra 40/43, 8 Dec Mercury-Mars 9/11, 10 Dec Capricorn 7/8. Avg reel reach 34 (last week high 21). 18:00 static pillars reach 0-2 (free-chart 2; one-in-twelve 0; rest 1). 0 saves, 0 shares, 0 comments, 0 follows on every IG post; 2 likes total (Scorpio reel).",
+        "facebook": "07:00 sky Reels: reported reach 0 all days (FB underreports Reel reach); video views 6 Dec 108, 7 Dec 96, 5 Dec 69, 10 Dec 24, 8 Dec 3, 9 Dec 2. 18:00 pillars reach 0 with 0 reactions/shares/comments/link clicks all 6 days. No FB link clicks at all this week. (FB has no per-post saves metric.)",
+        "tiktok": "Single 07:00 sky Reel per day. Views: 6 Dec 369, 7 Dec 308, 10 Dec 245, 9 Dec 207, 5 Dec 198, 8 Dec 136. Avg 244. Likes: 9 Dec 10, 6 Dec 8, 10 Dec 7, 7 Dec 4, 5 Dec 3, 8 Dec 2 (34 total). 0 shares, 0 comments all days. TikTok still beats IG/FB on audience by roughly 5-10x. Saves metric now exists for videos published after 19 Nov but came back EMPTY for @tideglyph (not reported, not zero); Metricool still exposes no TikTok reach, saves, profile visits or follows per post.",
+        "metaAds": "Account 1642736234081287. Tideglyph 'TG | Big three | Traffic | Nov 2026' now PAUSED, delivery off: R0 spend, 0 impressions, 0 landing-page views this week (ad set ended 25 Nov 23:59), budget_remaining R71, daily_budget R71. Off 16 days. TablePics campaigns in the same account excluded per brand isolation.",
+        "umami": "unavailable - website analytics live on Daniel's computer, not reachable from a scheduled cloud run (no device bridge). /chart visitors by utm_source, form-start and chart-shown counts could not be pulled.",
+        "email": "MailerLite not wired to a Tideglyph list yet (connector authenticated to the shared OmniStrata account); email metrics skipped per method."
+      },
+      "ranking": "Intended metric (saves+shares)/reach was 0 for every IG and FB post again (7th week running): no IG or FB post earned a save or share. Ranked by reach. IG: 6 Dec Scorpio reel (55) > 7 Dec Sag-Moon (49) > 9 Dec new-moon (46) > 5 Dec Libra (40) > 8 Dec Mercury-Mars reel (9) > 10 Dec Capricorn reel (7) > all pillars (0-2). FB all reach 0.",
+      "bestHook": "6 Dec 07:00 sky Reel 'The Moon slips into deep-water Scorpio. What have you been keeping just under the surface?' Best on every network: IG reach 55 (week high), TikTok 369 views + 8 likes, FB 108 video views (week high). Works because the image is concrete and sensory ('deep-water Scorpio') and the question is quietly intriguing and personal, inviting private reflection rather than a public answer. The 9 Dec new-moon reel drew the most TikTok likes (10).",
+      "weakestHook": "8 Dec 07:00 sky Reel 'Mercury and Mars pull in different directions. Where do your thoughts and your actions feel out of step?' Lowest of the Reels everywhere (IG reach 9, TikTok 136 views - week low, 2 likes). Same pattern as last week's weakest (Mercury square Jupiter): a planet-tension aspect framed as friction / being 'out of step' is abstract and faintly cautionary, less inviting than a warm, concrete Moon-ingress line. Separately, the 18:00 static pillars stay structurally weakest (IG reach 0-2, FB 0, zero actions) - the format, not the words.",
+      "tiktokFormatTest": "Concluded 25 Nov, verdict KEEP REELS (written into the runbook 27 Nov). Over the full test: carousels 375 vs Reels 255 avg views (+47%, below the +50% threshold); (shares+saves)/view not computable (Metricool exposed no TikTok saves/profile-visits/follows; shares 1 vs 0). From 26 Nov TikTok is back to the single 07:00 sky Reel, which ran all week. No format test this week.",
+      "oneChange": "For next Monday's batch: build the 18:00 pillar as a short Reel / vertical video (make_photo.py --reel) on Instagram and Facebook instead of a static card. Reason: 7th review running that static pillars reach 0-2 people with zero saves/shares, while this week's sky Reels reached up to 55 on IG and 136-369 views on TikTok - Reels are the only format shown to non-followers, and the gap is now the widest it has been. This change keeps being recommended and deferred. REPORT-ONLY FLAG (outside the batch): relaunch or extend the paused Meta ad set - paid ads are the main /chart traffic source and have been off 16 days.",
+      "crossBrandLesson": "Re-offer last week's unfiled lesson, now proven again: a paid ad set with a fixed end date stops silently (the parent campaign read ACTIVE for a week, then flipped to PAUSED) and spend/traffic go to zero with no alert. Tideglyph's have now been dark 16 days. Every brand's Friday review should assert that live campaigns actually delivered in the last 24-48h (nonzero impressions), not only that budgets are not overspent. Pairs with the organic version (assert posts exist for the coming 7 days - Tideglyph passes this week). Offered to Daniel, not yet filed.",
+      "note": "Review-only; no public changes. Connectors (Metricool, Meta Ads, GitHub) worked; Umami blocked only by the missing device bridge in a scheduled cloud run; MailerLite not wired to Tideglyph. Posting cadence is now stable: no gaps this week, Dec 11-13 scheduled/pending.",
+      "runType": "scheduled-cloud-review"
     }
   ],
   "events": [
