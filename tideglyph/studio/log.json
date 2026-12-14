@@ -2158,6 +2158,364 @@
       "crossBrandLesson": "Re-offer last week's unfiled lesson, now proven again: a paid ad set with a fixed end date stops silently (the parent campaign read ACTIVE for a week, then flipped to PAUSED) and spend/traffic go to zero with no alert. Tideglyph's have now been dark 16 days. Every brand's Friday review should assert that live campaigns actually delivered in the last 24-48h (nonzero impressions), not only that budgets are not overspent. Pairs with the organic version (assert posts exist for the coming 7 days - Tideglyph passes this week). Offered to Daniel, not yet filed.",
       "note": "Review-only; no public changes. Connectors (Metricool, Meta Ads, GitHub) worked; Umami blocked only by the missing device bridge in a scheduled cloud run; MailerLite not wired to Tideglyph. Posting cadence is now stable: no gaps this week, Dec 11-13 scheduled/pending.",
       "runType": "scheduled-cloud-review"
+    },
+    {
+      "type": "weekly-batch-scheduled",
+      "date": "2026-12-14",
+      "range": "2026-12-14 to 2026-12-20",
+      "note": "Photo-led week (make_photo.py). TikTok back to the single 07:00 today's-sky Reel per the 27 Nov verdict (keep Reels); no carousels. 5 posts/day: IG+FB+TikTok Reel at 07:00, IG+FB pillar at 18:00. All brand 7442919, autoPublish true.",
+      "posts": [
+        {
+          "date": "2026-12-14",
+          "slot": "07:00",
+          "network": "instagram",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-14.mp4",
+          "transit": "Mercury trine Saturn",
+          "metricoolId": 467062425
+        },
+        {
+          "date": "2026-12-14",
+          "slot": "07:00",
+          "network": "facebook",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-14.mp4",
+          "transit": "Mercury trine Saturn",
+          "metricoolId": 467062438
+        },
+        {
+          "date": "2026-12-14",
+          "slot": "07:00",
+          "network": "tiktok",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-14.mp4",
+          "transit": "Mercury trine Saturn",
+          "metricoolId": 467062450
+        },
+        {
+          "date": "2026-12-14",
+          "slot": "18:00",
+          "network": "instagram",
+          "kind": "pillar",
+          "format": "photo card",
+          "media": "pillars-photo/2026-12-14.png",
+          "pillar": "one in twelve",
+          "metricoolId": 467062465
+        },
+        {
+          "date": "2026-12-14",
+          "slot": "18:00",
+          "network": "facebook",
+          "kind": "pillar",
+          "format": "photo card",
+          "media": "pillars-photo/2026-12-14.png",
+          "pillar": "one in twelve",
+          "metricoolId": 467062480
+        },
+        {
+          "date": "2026-12-15",
+          "slot": "07:00",
+          "network": "instagram",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-15.mp4",
+          "transit": "Moon opposition Jupiter",
+          "metricoolId": 467063019
+        },
+        {
+          "date": "2026-12-15",
+          "slot": "07:00",
+          "network": "facebook",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-15.mp4",
+          "transit": "Moon opposition Jupiter",
+          "metricoolId": 467063036
+        },
+        {
+          "date": "2026-12-15",
+          "slot": "07:00",
+          "network": "tiktok",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-15.mp4",
+          "transit": "Moon opposition Jupiter",
+          "metricoolId": 467063046
+        },
+        {
+          "date": "2026-12-15",
+          "slot": "18:00",
+          "network": "instagram",
+          "kind": "pillar",
+          "format": "photo card",
+          "media": "pillars-photo/2026-12-15.png",
+          "pillar": "what the free chart shows",
+          "metricoolId": 467063058
+        },
+        {
+          "date": "2026-12-15",
+          "slot": "18:00",
+          "network": "facebook",
+          "kind": "pillar",
+          "format": "photo card",
+          "media": "pillars-photo/2026-12-15.png",
+          "pillar": "what the free chart shows",
+          "metricoolId": 467063069
+        },
+        {
+          "date": "2026-12-16",
+          "slot": "07:00",
+          "network": "instagram",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-16.mp4",
+          "transit": "Moon trine Venus",
+          "metricoolId": 467063084
+        },
+        {
+          "date": "2026-12-16",
+          "slot": "07:00",
+          "network": "facebook",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-16.mp4",
+          "transit": "Moon trine Venus",
+          "metricoolId": 467063097
+        },
+        {
+          "date": "2026-12-16",
+          "slot": "07:00",
+          "network": "tiktok",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-16.mp4",
+          "transit": "Moon trine Venus",
+          "metricoolId": 467063110
+        },
+        {
+          "date": "2026-12-16",
+          "slot": "18:00",
+          "network": "instagram",
+          "kind": "pillar",
+          "format": "photo card",
+          "media": "pillars-photo/2026-12-16.png",
+          "pillar": "don't know your birth time",
+          "metricoolId": 467063120
+        },
+        {
+          "date": "2026-12-16",
+          "slot": "18:00",
+          "network": "facebook",
+          "kind": "pillar",
+          "format": "photo card",
+          "media": "pillars-photo/2026-12-16.png",
+          "pillar": "don't know your birth time",
+          "metricoolId": 467063135
+        },
+        {
+          "date": "2026-12-17",
+          "slot": "07:00",
+          "network": "instagram",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-17.mp4",
+          "transit": "Sun trine Jupiter",
+          "metricoolId": 467063639
+        },
+        {
+          "date": "2026-12-17",
+          "slot": "07:00",
+          "network": "facebook",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-17.mp4",
+          "transit": "Sun trine Jupiter",
+          "metricoolId": 467063653
+        },
+        {
+          "date": "2026-12-17",
+          "slot": "07:00",
+          "network": "tiktok",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-17.mp4",
+          "transit": "Sun trine Jupiter",
+          "metricoolId": 467063669
+        },
+        {
+          "date": "2026-12-17",
+          "slot": "18:00",
+          "network": "instagram",
+          "kind": "pillar",
+          "format": "photo card",
+          "media": "pillars-photo/2026-12-17.png",
+          "pillar": "the journal",
+          "metricoolId": 467063681
+        },
+        {
+          "date": "2026-12-17",
+          "slot": "18:00",
+          "network": "facebook",
+          "kind": "pillar",
+          "format": "photo card",
+          "media": "pillars-photo/2026-12-17.png",
+          "pillar": "the journal",
+          "metricoolId": 467063693
+        },
+        {
+          "date": "2026-12-18",
+          "slot": "07:00",
+          "network": "instagram",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-18.mp4",
+          "transit": "Moon conjunct Saturn",
+          "metricoolId": 467063706
+        },
+        {
+          "date": "2026-12-18",
+          "slot": "07:00",
+          "network": "facebook",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-18.mp4",
+          "transit": "Moon conjunct Saturn",
+          "metricoolId": 467063720
+        },
+        {
+          "date": "2026-12-18",
+          "slot": "07:00",
+          "network": "tiktok",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-18.mp4",
+          "transit": "Moon conjunct Saturn",
+          "metricoolId": 467063736
+        },
+        {
+          "date": "2026-12-18",
+          "slot": "18:00",
+          "network": "instagram",
+          "kind": "pillar",
+          "format": "photo card",
+          "media": "pillars-photo/2026-12-18.png",
+          "pillar": "privacy",
+          "metricoolId": 467063750
+        },
+        {
+          "date": "2026-12-18",
+          "slot": "18:00",
+          "network": "facebook",
+          "kind": "pillar",
+          "format": "photo card",
+          "media": "pillars-photo/2026-12-18.png",
+          "pillar": "privacy",
+          "metricoolId": 467063764
+        },
+        {
+          "date": "2026-12-19",
+          "slot": "07:00",
+          "network": "instagram",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-19.mp4",
+          "transit": "Sun trine Jupiter",
+          "metricoolId": 467064243
+        },
+        {
+          "date": "2026-12-19",
+          "slot": "07:00",
+          "network": "facebook",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-19.mp4",
+          "transit": "Sun trine Jupiter",
+          "metricoolId": 467064256
+        },
+        {
+          "date": "2026-12-19",
+          "slot": "07:00",
+          "network": "tiktok",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-19.mp4",
+          "transit": "Sun trine Jupiter",
+          "metricoolId": 467064271
+        },
+        {
+          "date": "2026-12-19",
+          "slot": "18:00",
+          "network": "instagram",
+          "kind": "pillar",
+          "format": "photo card",
+          "media": "pillars-photo/2026-12-19.png",
+          "pillar": "a plain explainer (Saturn return)",
+          "metricoolId": 467064288
+        },
+        {
+          "date": "2026-12-19",
+          "slot": "18:00",
+          "network": "facebook",
+          "kind": "pillar",
+          "format": "photo card",
+          "media": "pillars-photo/2026-12-19.png",
+          "pillar": "a plain explainer (Saturn return)",
+          "metricoolId": 467064302
+        },
+        {
+          "date": "2026-12-20",
+          "slot": "07:00",
+          "network": "instagram",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-20.mp4",
+          "transit": "Moon trine Mars",
+          "metricoolId": 467064314
+        },
+        {
+          "date": "2026-12-20",
+          "slot": "07:00",
+          "network": "facebook",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-20.mp4",
+          "transit": "Moon trine Mars",
+          "metricoolId": 467064325
+        },
+        {
+          "date": "2026-12-20",
+          "slot": "07:00",
+          "network": "tiktok",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-20.mp4",
+          "transit": "Moon trine Mars",
+          "metricoolId": 467064341
+        },
+        {
+          "date": "2026-12-20",
+          "slot": "18:00",
+          "network": "instagram",
+          "kind": "pillar",
+          "format": "photo card",
+          "media": "pillars-photo/2026-12-20.png",
+          "pillar": "sign spotlight (Sagittarius into Capricorn)",
+          "metricoolId": 467064355
+        },
+        {
+          "date": "2026-12-20",
+          "slot": "18:00",
+          "network": "facebook",
+          "kind": "pillar",
+          "format": "photo card",
+          "media": "pillars-photo/2026-12-20.png",
+          "pillar": "sign spotlight (Sagittarius into Capricorn)",
+          "metricoolId": 467064366
+        }
+      ]
     }
   ],
   "events": [
