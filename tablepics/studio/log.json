@@ -1445,6 +1445,85 @@
     "Report only: nothing posted, scheduled, sent or changed in Metricool or Meta Ads.",
     "Confluence page 18186247 not edited this run (earlier runs held off because of Daniel's unpublished draft); Results log row still to add."
    ]
+  },
+  {
+   "date": "2026-12-14",
+   "type": "batch",
+   "window": "2026-12-14 to 2026-12-28",
+   "run_note": "Scheduled Monday batch, Mon 14 Dec about 07:22 SAST.",
+   "posts": [
+    {
+     "date": "2026-12-22 18:30",
+     "network": "instagram",
+     "kind": "reel",
+     "angle": "weddings-morningafter",
+     "hook": "Morning after? Ninety phones. Nothing sent.",
+     "media": "https://raw.githubusercontent.com/Biz-Builder/OmnistrataMedia/main/tablepics/reels/2026-12-22-weddings-morningafter.mp4",
+     "metricool_id": 467119881,
+     "status": "draft"
+    },
+    {
+     "date": "2026-12-22 18:30",
+     "network": "facebook",
+     "kind": "reel",
+     "angle": "weddings-morningafter",
+     "hook": "Morning after? Ninety phones. Nothing sent.",
+     "media": "https://raw.githubusercontent.com/Biz-Builder/OmnistrataMedia/main/tablepics/reels/2026-12-22-weddings-morningafter.mp4",
+     "metricool_id": 467119886,
+     "status": "draft",
+     "link": "https://tablepics.co.za/weddings?utm_source=facebook&utm_medium=organic_social&utm_campaign=tablepics_organic&utm_content=2026-12-22_reel"
+    },
+    {
+     "date": "2026-12-25 18:30",
+     "network": "instagram",
+     "kind": "reel",
+     "angle": "weddings-bouquet",
+     "hook": "Bouquet toss? Fifteen phones. None send it.",
+     "media": "https://raw.githubusercontent.com/Biz-Builder/OmnistrataMedia/main/tablepics/reels/2026-12-25-weddings-bouquet.mp4",
+     "metricool_id": 467119894,
+     "status": "draft"
+    },
+    {
+     "date": "2026-12-25 18:30",
+     "network": "facebook",
+     "kind": "reel",
+     "angle": "weddings-bouquet",
+     "hook": "Bouquet toss? Fifteen phones. None send it.",
+     "media": "https://raw.githubusercontent.com/Biz-Builder/OmnistrataMedia/main/tablepics/reels/2026-12-25-weddings-bouquet.mp4",
+     "metricool_id": 467119901,
+     "status": "draft",
+     "link": "https://tablepics.co.za/weddings?utm_source=facebook&utm_medium=organic_social&utm_campaign=tablepics_organic&utm_content=2026-12-25_reel"
+    }
+   ],
+   "queued_checked": [
+    {
+     "date": "2026-12-15 18:30",
+     "angle": "weddings-guestbook",
+     "metricool_id": [
+      457224196,
+      457224227
+     ],
+     "status": "draft (from 7 Dec batch, still awaiting Daniel)"
+    },
+    {
+     "date": "2026-12-18 18:30",
+     "angle": "weddings-toast",
+     "metricool_id": [
+      457224243,
+      457224264
+     ],
+     "status": "draft (from 7 Dec batch, still awaiting Daniel)"
+    }
+   ],
+   "friday_change_applied": "Both hooks name a visual moment and a count of phones (11 Dec review): 'Ninety phones' and 'Fifteen phones'.",
+   "photos": "22 Dec reuses photos/privacy.jpg (first use as a Reel opener). 25 Dec uses a new Canva AI photo, photos/wedding-bouquet-toss.jpg (media MAHdrSS85qQ, holder page 29, fetched by the Fetch media workflow).",
+   "note": "All four new posts are Metricool drafts, not scheduled: tablepics.co.za still blocked from the cloud run (proxy 403), so claims could not be matched to the live site. Claims reuse the wording of the queued 15 and 18 Dec posts. QR decodes to https://tablepics.com on both Reels; raw URLs returned 200. Instagram isAiGenerated false. Runbook plan (Reels only since 12 Nov) followed over the task prompt's mention of carousels in other slots. 25 Dec slot falls on Christmas Day.",
+   "open_items": {
+    "live_site": "Still unreadable from the cloud run (proxy 403). Ask Daniel to allow tablepics.co.za in the network settings.",
+    "drafts_backlog": "Eight TablePics Reel posts (15, 18, 22, 25 Dec) now sit as drafts; nothing is set to publish after 11 Dec unless Daniel approves.",
+    "confluence": "Page 18186247 not edited: Daniel's unpublished draft (version from 7 Dec) is still open.",
+    "ad_proposal": "Weddings campaign proposal from the 4 Dec review still awaits Daniel; nothing changed in Meta Ads."
+   }
   }
  ]
 }
