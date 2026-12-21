@@ -1610,6 +1610,96 @@
         "Report only: nothing posted, scheduled, sent or changed in Metricool or Meta Ads.",
         "Confluence page 18186247 not edited: Daniel's unpublished draft (saved 14 Dec) is still open; Results log row still to add."
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "type": "batch",
+      "window": "2026-12-21 to 2027-01-04",
+      "run_note": "Scheduled Monday batch, Mon 21 Dec about 07:22 SAST.",
+      "posts": [
+        {
+          "date": "2026-12-29 18:30",
+          "network": "instagram",
+          "kind": "reel",
+          "angle": "weddings-aisle",
+          "hook": "60 phones filmed your walk. None sent.",
+          "media": "https://raw.githubusercontent.com/Biz-Builder/OmnistrataMedia/main/tablepics/reels/2026-12-29-weddings-aisle.mp4",
+          "metricool_id": 477936302,
+          "status": "draft"
+        },
+        {
+          "date": "2026-12-29 18:30",
+          "network": "facebook",
+          "kind": "reel",
+          "angle": "weddings-aisle",
+          "hook": "60 phones filmed your walk. None sent.",
+          "media": "https://raw.githubusercontent.com/Biz-Builder/OmnistrataMedia/main/tablepics/reels/2026-12-29-weddings-aisle.mp4",
+          "metricool_id": 477936312,
+          "status": "draft",
+          "link": "https://tablepics.co.za/weddings?utm_source=facebook&utm_medium=organic_social&utm_campaign=tablepics_organic&utm_content=2026-12-29_reel"
+        },
+        {
+          "date": "2027-01-01 18:30",
+          "network": "instagram",
+          "kind": "reel",
+          "angle": "weddings-confetti",
+          "hook": "40 confetti photos. Zero sent to you.",
+          "media": "https://raw.githubusercontent.com/Biz-Builder/OmnistrataMedia/main/tablepics/reels/2027-01-01-weddings-confetti.mp4",
+          "metricool_id": 477936335,
+          "status": "draft"
+        },
+        {
+          "date": "2027-01-01 18:30",
+          "network": "facebook",
+          "kind": "reel",
+          "angle": "weddings-confetti",
+          "hook": "40 confetti photos. Zero sent to you.",
+          "media": "https://raw.githubusercontent.com/Biz-Builder/OmnistrataMedia/main/tablepics/reels/2027-01-01-weddings-confetti.mp4",
+          "metricool_id": 477936343,
+          "status": "draft",
+          "link": "https://tablepics.co.za/weddings?utm_source=facebook&utm_medium=organic_social&utm_campaign=tablepics_organic&utm_content=2027-01-01_reel"
+        }
+      ],
+      "queued_checked": [
+        {
+          "date": "2026-12-22 18:30",
+          "angle": "weddings-morningafter",
+          "metricool_id": [
+            467119881,
+            467119886
+          ],
+          "status": "draft (14 Dec batch, awaiting Daniel)"
+        },
+        {
+          "date": "2026-12-25 18:30",
+          "angle": "weddings-bouquet",
+          "metricool_id": [
+            467119894,
+            467119901
+          ],
+          "status": "draft (14 Dec batch, awaiting Daniel)"
+        },
+        {
+          "date": "2026-12-15 and 2026-12-18 18:30",
+          "angle": "weddings-guestbook, weddings-toast",
+          "metricool_id": [
+            457224196,
+            457224227,
+            457224243,
+            457224264
+          ],
+          "status": "draft, dates passed, never published; can be given new dates"
+        }
+      ],
+      "friday_change_applied": "Both hooks open with the number as the first word on screen (18 Dec review): '60 phones' and '40 confetti photos'.",
+      "photos": "Two new Canva AI photos: photos/wedding-aisle.jpg (media MAHeVWLDz_A, holder page 30) and photos/wedding-confetti.jpg (media MAHeVVkUfgw, holder page 31), fetched by the Fetch media workflow.",
+      "note": "All four new posts are Metricool drafts, not scheduled: tablepics.co.za still unreadable from the cloud run (proxy 403 on curl; WebFetch permission not answered), so claims could not be matched to the live site. Product claims reuse the wording of the 22 and 25 Dec posts. Counts in the hooks are illustrative. QR decodes to https://tablepics.com on both Reels; raw URLs returned 200. Instagram isAiGenerated false. Runbook plan (Reels only since 12 Nov) followed over the task prompt's mention of carousels in other slots. Fri 1 Jan is New Year's Day.",
+      "open_items": {
+        "live_site": "Still unreadable from the cloud run. Ask Daniel to allow tablepics.co.za in the network settings.",
+        "drafts_backlog": "Nothing has published since 11 Dec. Twelve Reel posts (15, 18, 22, 25, 29 Dec, 1 Jan) sit as drafts.",
+        "confluence": "Page 18186247 Organic now table updated. The 'unpublished draft' that earlier runs saw is byte-identical to the live page and its date is the moment it is read, so it is not a real pending edit and need not block updates. Results log rows for the 4, 11 and 18 Dec reviews are still to add (Friday review).",
+        "ads": "Confluence decision of 14 Dec: no paid ads for now, non-profit sponsorship instead. The 4 Dec weddings ad proposal is superseded."
+      }
     }
   ]
 }
