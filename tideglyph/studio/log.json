@@ -2544,6 +2544,236 @@
       "crossBrandLesson": "A social channel can silently disconnect from the scheduler (Metricool): the handle drops from brand settings, queued posts to it error with no alert, and its analytics vanish. The batch had no connection pre-check, so Instagram posts kept queuing and failing and only the Friday review caught it. Every brand's Monday batch should assert each target network is still connected before scheduling, and every Friday review should confirm each network actually published in the last 24-48h, not only that posts were queued. Pairs with last week's still-unfiled lesson (assert live paid campaigns actually delivered, not only that budgets are not overspent) and the organic version (assert posts exist for the coming 7 days). Offered to Daniel, not yet filed.",
       "note": "Review-only; no public changes. Connectors (Metricool, Meta Ads, GitHub) worked. Instagram disconnected inside Metricool is an account issue, separate from the device-bridge limit that blocks Umami in a scheduled cloud run. MailerLite not wired to Tideglyph. No numbers invented; Instagram reported as unmeasurable rather than zero.",
       "runType": "scheduled-cloud-review"
+    },
+    {
+      "type": "weekly-batch-scheduled",
+      "date": "2026-12-21",
+      "range": "2026-12-21 to 2026-12-27",
+      "note": "Photo-led week (make_photo.py). INSTAGRAM HELD ALL WEEK: pre-flight getBrandSettings check (per the Dec 18 review's one change) confirmed brand 7442919 still lists no instagramData handle, so Instagram is disconnected inside Metricool; its 14 posts (07:00 sky Reel + 18:00 pillar x7) were NOT queued, to avoid the silent 'Instagram was disconnected' failures seen Dec 18-20. Scheduled 21 posts to Facebook + TikTok only: 07:00 FB Reel + TikTok Reel of the sky MP4 (videoCoverMilliseconds 7500, isAigc/isAiGenerated false), 18:00 FB pillar PNG. TikTok is the single 07:00 sky Reel per day per the 27 Nov verdict (keep Reels); no carousels, no second TikTok post. All brand 7442919, autoPublish true, Africa/Johannesburg. Pre-flight scheduler check found the Dec 21-27 window empty (no overlap). Report-only flags for Daniel: (1) reconnect Instagram to brand 7442919 in Metricool; (2) the paused Meta ad set has left paid /chart traffic off ~28 days.",
+      "networksScheduled": [
+        "facebook",
+        "tiktok"
+      ],
+      "networksHeld": [
+        "instagram"
+      ],
+      "instagramHeld": {
+        "reason": "Instagram disconnected from brand 7442919 in Metricool (account issue, flagged in the Dec 18 review); brand still lists no instagramData handle at this run.",
+        "slotsNotQueued": "07:00 sky Reel and 18:00 pillar, each x7 days (14 IG posts)",
+        "backfill": "Once Daniel reconnects Instagram, the same media (reels-photo/DATE.mp4, pillars-photo/DATE.png) can be queued: IG Reel type REEL showReelOnFeed true coverMs 7500; IG pillar type POST; caption ends 'Find your big three, free: link in bio.'"
+      },
+      "posts": [
+        {
+          "date": "2026-12-21",
+          "slot": "07:00",
+          "network": "facebook",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-21.mp4",
+          "transit": "Moon moving into Gemini",
+          "metricoolId": 477871969
+        },
+        {
+          "date": "2026-12-21",
+          "slot": "07:00",
+          "network": "tiktok",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-21.mp4",
+          "transit": "Moon moving into Gemini",
+          "metricoolId": 477872700
+        },
+        {
+          "date": "2026-12-21",
+          "slot": "18:00",
+          "network": "facebook",
+          "kind": "pillar",
+          "format": "photo card",
+          "media": "pillars-photo/2026-12-21.png",
+          "pillar": "one in twelve",
+          "metricoolId": 477872716
+        },
+        {
+          "date": "2026-12-22",
+          "slot": "07:00",
+          "network": "facebook",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-22.mp4",
+          "transit": "Moon in easy aspect to Saturn",
+          "metricoolId": 477872735
+        },
+        {
+          "date": "2026-12-22",
+          "slot": "07:00",
+          "network": "tiktok",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-22.mp4",
+          "transit": "Moon in easy aspect to Saturn",
+          "metricoolId": 477872751
+        },
+        {
+          "date": "2026-12-22",
+          "slot": "18:00",
+          "network": "facebook",
+          "kind": "pillar",
+          "format": "photo card",
+          "media": "pillars-photo/2026-12-22.png",
+          "pillar": "what the free chart shows",
+          "metricoolId": 477872773
+        },
+        {
+          "date": "2026-12-23",
+          "slot": "07:00",
+          "network": "facebook",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-23.mp4",
+          "transit": "Mercury in trine with Jupiter",
+          "metricoolId": 477872788
+        },
+        {
+          "date": "2026-12-23",
+          "slot": "07:00",
+          "network": "tiktok",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-23.mp4",
+          "transit": "Mercury in trine with Jupiter",
+          "metricoolId": 477873185
+        },
+        {
+          "date": "2026-12-23",
+          "slot": "18:00",
+          "network": "facebook",
+          "kind": "pillar",
+          "format": "photo card",
+          "media": "pillars-photo/2026-12-23.png",
+          "pillar": "don't know your birth time",
+          "metricoolId": 477873206
+        },
+        {
+          "date": "2026-12-24",
+          "slot": "07:00",
+          "network": "facebook",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-24.mp4",
+          "transit": "Mercury still trine Jupiter",
+          "metricoolId": 477873228
+        },
+        {
+          "date": "2026-12-24",
+          "slot": "07:00",
+          "network": "tiktok",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-24.mp4",
+          "transit": "Mercury still trine Jupiter",
+          "metricoolId": 477873236
+        },
+        {
+          "date": "2026-12-24",
+          "slot": "18:00",
+          "network": "facebook",
+          "kind": "pillar",
+          "format": "photo card",
+          "media": "pillars-photo/2026-12-24.png",
+          "pillar": "privacy",
+          "metricoolId": 477873253
+        },
+        {
+          "date": "2026-12-25",
+          "slot": "07:00",
+          "network": "facebook",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-25.mp4",
+          "transit": "Moon moving into Leo",
+          "metricoolId": 477873273
+        },
+        {
+          "date": "2026-12-25",
+          "slot": "07:00",
+          "network": "tiktok",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-25.mp4",
+          "transit": "Moon moving into Leo",
+          "metricoolId": 477873293
+        },
+        {
+          "date": "2026-12-25",
+          "slot": "18:00",
+          "network": "facebook",
+          "kind": "pillar",
+          "format": "photo card",
+          "media": "pillars-photo/2026-12-25.png",
+          "pillar": "the journal",
+          "metricoolId": 477873721
+        },
+        {
+          "date": "2026-12-26",
+          "slot": "07:00",
+          "network": "facebook",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-26.mp4",
+          "transit": "Moon in trine with Saturn",
+          "metricoolId": 477873736
+        },
+        {
+          "date": "2026-12-26",
+          "slot": "07:00",
+          "network": "tiktok",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-26.mp4",
+          "transit": "Moon in trine with Saturn",
+          "metricoolId": 477873750
+        },
+        {
+          "date": "2026-12-26",
+          "slot": "18:00",
+          "network": "facebook",
+          "kind": "pillar",
+          "format": "photo card",
+          "media": "pillars-photo/2026-12-26.png",
+          "pillar": "a plain explainer (Moon sign)",
+          "metricoolId": 477873766
+        },
+        {
+          "date": "2026-12-27",
+          "slot": "07:00",
+          "network": "facebook",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-27.mp4",
+          "transit": "Moon moving into Virgo",
+          "metricoolId": 477873781
+        },
+        {
+          "date": "2026-12-27",
+          "slot": "07:00",
+          "network": "tiktok",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-27.mp4",
+          "transit": "Moon moving into Virgo",
+          "metricoolId": 477873795
+        },
+        {
+          "date": "2026-12-27",
+          "slot": "18:00",
+          "network": "facebook",
+          "kind": "pillar",
+          "format": "photo card",
+          "media": "pillars-photo/2026-12-27.png",
+          "pillar": "sign spotlight (Capricorn)",
+          "metricoolId": 477873826
+        }
+      ]
     }
   ],
   "events": [
