@@ -2774,6 +2774,35 @@
           "metricoolId": 477873826
         }
       ]
+    },
+    {
+      "date": "2026-12-25",
+      "type": "review",
+      "week": "2026-12-19 to 2026-12-25",
+      "networks": [
+        "facebook",
+        "instagram",
+        "tiktok"
+      ],
+      "status": "Week 11 Friday review. Review-only run: nothing posted, scheduled or changed; no ad, budget or campaign touched. Metricool, Meta Ads and GitHub connectors worked. Instagram still DISCONNECTED from brand 7442919 in Metricool (brand lists no instagramData handle; third review week down). Umami not reachable (website analytics live on Daniel's computer, no device bridge in a scheduled cloud run). MailerLite still not wired to a Tideglyph list, so email metrics skipped per method. No numbers invented; where Metricool exposes nothing (Instagram all week, TikTok reach and saves) it is reported as unmeasurable, not zero.",
+      "keyFinding": "TikTok is now carrying organic reach almost alone. Instagram stayed disconnected a third week (held correctly by the Dec 21 batch pre-flight check), and Facebook organic reach is effectively dark (feed reach reports 0 on every pillar, reel reach reports 0, only 48 FB reel video views all week). TikTok drew 826 views across 6 measured videos, so the only real audience signal this week is TikTok views. Separately, the Tideglyph Meta campaign has now been paused ~30 days (since the 25 Nov stop_time), so paid /chart traffic is still off.",
+      "numbers": {
+        "window": "Measured Dec 19-24; the Dec 25 07:00 Reels are too fresh for stats and the Dec 25 18:00 FB pillar had not fired at run time (16:42).",
+        "tiktok": "6 videos with data (sky Reels, 07:00): 826 views total (163,151,117,161,93,141), avg ~138/video; 13 likes total; 0 shares; 0 comments. Reach and Saves not exposed by Metricool for these (null), so (shares+saves)/view not computable. Followers 9 (flat), 0 new followers, profile views unreported.",
+        "facebook_reels": "6 sky Reels: 48 video views total (Dec19 6, Dec20 16, Dec21 1, Dec22 11, Dec23 8, Dec24 6); 0 likes, 0 actions; reel reach reported 0 (FB underreports reel reach for a 2-follower page).",
+        "facebook_pillars": "6 feed pillars: reach reported 0 on all; 3 reactions total (1 each on 'one in twelve', 'what the free chart shows', solstice spotlight); 0 shares, 0 comments, 0 link clicks.",
+        "instagram": "NO DATA. Brand 7442919 still lists no instagramData handle; Dec 19-20 IG posts errored 'Instagram was disconnected' and Dec 21-25 IG was not queued. Unmeasurable, not zero.",
+        "followers": "Facebook 2 (flat), TikTok 9 (flat)."
+      },
+      "ranking": "Requested metric (saves+shares per reach, IG+FB) is NOT computable this week: Instagram has no data (disconnected); Facebook exposes no saves in Metricool, every post had 0 shares, and reach reports 0 on every post, so the ratio is 0/0 everywhere. Ranked instead on the only available signal, views on the identical sky headlines (TikTok + FB reel). Best hook: 'The Sun and Jupiter reach their warmest angle this month' (Dec 19, TikTok 163, the week's top) and 'The Moon and Saturn fall into a steady rhythm' (Dec 22, TikTok 161, FB reel 11) - concrete, warm, one clear image of what the sky is doing. Weakest hook: 'Mercury and Jupiter open up the bigger picture' (Dec 23, TikTok 93, the week's low) and the near-duplicate 'Mercury still leans toward Jupiter, and the view stays wide' (Dec 24) - abstract 'bigger picture / wider view' framing with no concrete image, and two near-identical Mercury-Jupiter hooks ran back to back.",
+      "tiktokFormatTest": "Concluded 27 Nov 2026, verdict KEEP REELS, already recorded in the RUNBOOK TikTok format-test section (carousels led views +47 percent, under the +50 percent bar; shares+saves per view not computable as Metricool exposes no TikTok saves/profile visits/follows per post). Nothing to compute or write this run. TikTok has run the single 07:00 sky Reel per day since 26 Nov, as the verdict directs.",
+      "meta": "Account 1642736234081287. Tideglyph campaign 'TG | Big three | Traffic | Nov 2026' (120250988937760507) PAUSED, stop_time 2026-11-25, daily budget ZAR71. Last 7 days: R0.00 spend, no impressions, 0 landing-page views. Paid /chart traffic off ~30 days. (The account's other campaigns are TablePics, not Tideglyph, and also spent R0; not part of this brand.) Report only, no ad changed.",
+      "umami": "Not reachable this run. Scheduled cloud session has no device bridge to Daniel's computer, where the Umami tools live, so /chart visitors by utm_source, form-start and chart-shown counts could not be pulled. Same as prior weeks.",
+      "oneChange": "For next Monday's batch: write every today's-sky headline as a concrete, physical image of what the sky is doing (name the planet or sign plus a tangible verb), and never run two near-identical hooks on consecutive days. Reason: this week the concrete sky hooks led views ('warmest angle' 163, 'steady rhythm' 161 on TikTok) while the abstract Mercury-Jupiter pair trailed ('bigger picture' 93, 'wider view' 141), and the back-to-back Mercury repeats on Dec 23-24 gave Dec 24 the weakest FB reel showing. TikTok is the only channel with real reach right now (826 views vs 48 FB reel views), so headline quality is the main lever the batch controls.",
+      "reportOnlyFlags": [
+        "Reconnect Instagram to brand 7442919 in Metricool (third week disconnected; Instagram is Tideglyph's best organic reach lever).",
+        "Tideglyph Meta ad set has been paused ~30 days, so paid /chart traffic is still off. Daniel's decision whether to relaunch; no ad changed in this run."
+      ]
     }
   ],
   "events": [
