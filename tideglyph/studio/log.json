@@ -2803,6 +2803,236 @@
         "Reconnect Instagram to brand 7442919 in Metricool (third week disconnected; Instagram is Tideglyph's best organic reach lever).",
         "Tideglyph Meta ad set has been paused ~30 days, so paid /chart traffic is still off. Daniel's decision whether to relaunch; no ad changed in this run."
       ]
+    },
+    {
+      "type": "weekly-batch-scheduled",
+      "date": "2026-12-28",
+      "range": "2026-12-28 to 2027-01-03",
+      "note": "Photo-led week (make_photo.py), New Year crossover. INSTAGRAM HELD ALL WEEK: pre-flight getBrandSettings check confirmed brand 7442919 still lists no instagramData handle (only facebookData and tiktokData), so Instagram is still disconnected inside Metricool; its 14 posts (07:00 sky Reel + 18:00 pillar x7) were NOT queued, same as the Dec 21 batch, to avoid the silent 'Instagram was disconnected' failures seen Dec 18-20. Scheduled 21 posts to Facebook + TikTok only: 07:00 FB Reel + TikTok Reel of the sky MP4 (videoCoverMilliseconds 7500, isAigc/isAiGenerated false, autoAddMusic false on TikTok), 18:00 FB pillar PNG. TikTok is the single 07:00 sky Reel per day per the 27 Nov verdict (keep Reels); no carousels, no second TikTok post (format test ended 25 Nov). Pre-flight scheduler check found the Dec 28-Jan 3 window empty (no overlap). TikTok caption still uses plain 'Find your big three: tideglyph.com/chart' (bio link not confirmed live). Report-only flags for Daniel: (1) reconnect Instagram to brand 7442919 in Metricool (still down, second week); (2) complete TikTok business verification so the bio link can go live; (3) the paused Meta ad set has now left paid /chart traffic off ~35 days.",
+      "networksScheduled": [
+        "facebook",
+        "tiktok"
+      ],
+      "networksHeld": [
+        "instagram"
+      ],
+      "instagramHeld": {
+        "reason": "Instagram disconnected from brand 7442919 in Metricool; brand still lists no instagramData handle at this run (second consecutive week, first flagged in the Dec 18 review).",
+        "slotsNotQueued": "07:00 sky Reel and 18:00 pillar, each x7 days (14 IG posts)",
+        "backfill": "Once Daniel reconnects Instagram, the same media (reels-photo/DATE.mp4, pillars-photo/DATE.png) can be queued: IG Reel type REEL showReelOnFeed true coverMs 7500; IG pillar type POST; caption ends 'Find your big three, free: link in bio.'"
+      },
+      "posts": [
+        {
+          "date": "2026-12-28",
+          "slot": "07:00",
+          "network": "facebook",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-28.mp4",
+          "transit": "Sun square Saturn",
+          "metricoolId": 489271800
+        },
+        {
+          "date": "2026-12-28",
+          "slot": "07:00",
+          "network": "tiktok",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-28.mp4",
+          "transit": "Sun square Saturn",
+          "metricoolId": 489272037
+        },
+        {
+          "date": "2026-12-28",
+          "slot": "18:00",
+          "network": "facebook",
+          "kind": "pillar",
+          "format": "photo card",
+          "media": "pillars-photo/2026-12-28.png",
+          "pillar": "one in twelve",
+          "metricoolId": 489272053
+        },
+        {
+          "date": "2026-12-29",
+          "slot": "07:00",
+          "network": "facebook",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-29.mp4",
+          "transit": "Sun square Saturn",
+          "metricoolId": 489272386
+        },
+        {
+          "date": "2026-12-29",
+          "slot": "07:00",
+          "network": "tiktok",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-29.mp4",
+          "transit": "Sun square Saturn",
+          "metricoolId": 489272401
+        },
+        {
+          "date": "2026-12-29",
+          "slot": "18:00",
+          "network": "facebook",
+          "kind": "pillar",
+          "format": "photo card",
+          "media": "pillars-photo/2026-12-29.png",
+          "pillar": "what the free chart shows",
+          "metricoolId": 489272414
+        },
+        {
+          "date": "2026-12-30",
+          "slot": "07:00",
+          "network": "facebook",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-30.mp4",
+          "transit": "Sun square Saturn",
+          "metricoolId": 489272428
+        },
+        {
+          "date": "2026-12-30",
+          "slot": "07:00",
+          "network": "tiktok",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-30.mp4",
+          "transit": "Sun square Saturn",
+          "metricoolId": 489272441
+        },
+        {
+          "date": "2026-12-30",
+          "slot": "18:00",
+          "network": "facebook",
+          "kind": "pillar",
+          "format": "photo card",
+          "media": "pillars-photo/2026-12-30.png",
+          "pillar": "don't know your birth time",
+          "metricoolId": 489272456
+        },
+        {
+          "date": "2026-12-31",
+          "slot": "07:00",
+          "network": "facebook",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-31.mp4",
+          "transit": "Mercury square Saturn",
+          "metricoolId": 489272831
+        },
+        {
+          "date": "2026-12-31",
+          "slot": "07:00",
+          "network": "tiktok",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2026-12-31.mp4",
+          "transit": "Mercury square Saturn",
+          "metricoolId": 489272845
+        },
+        {
+          "date": "2026-12-31",
+          "slot": "18:00",
+          "network": "facebook",
+          "kind": "pillar",
+          "format": "photo card",
+          "media": "pillars-photo/2026-12-31.png",
+          "pillar": "privacy",
+          "metricoolId": 489272858
+        },
+        {
+          "date": "2027-01-01",
+          "slot": "07:00",
+          "network": "facebook",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2027-01-01.mp4",
+          "transit": "Mercury trine Mars",
+          "metricoolId": 489272879
+        },
+        {
+          "date": "2027-01-01",
+          "slot": "07:00",
+          "network": "tiktok",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2027-01-01.mp4",
+          "transit": "Mercury trine Mars",
+          "metricoolId": 489272893
+        },
+        {
+          "date": "2027-01-01",
+          "slot": "18:00",
+          "network": "facebook",
+          "kind": "pillar",
+          "format": "photo card",
+          "media": "pillars-photo/2027-01-01.png",
+          "pillar": "the journal",
+          "metricoolId": 489272910
+        },
+        {
+          "date": "2027-01-02",
+          "slot": "07:00",
+          "network": "facebook",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2027-01-02.mp4",
+          "transit": "Sun conjunction Mercury",
+          "metricoolId": 489273294
+        },
+        {
+          "date": "2027-01-02",
+          "slot": "07:00",
+          "network": "tiktok",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2027-01-02.mp4",
+          "transit": "Sun conjunction Mercury",
+          "metricoolId": 489273307
+        },
+        {
+          "date": "2027-01-02",
+          "slot": "18:00",
+          "network": "facebook",
+          "kind": "pillar",
+          "format": "photo card",
+          "media": "pillars-photo/2027-01-02.png",
+          "pillar": "a plain explainer (rising sign)",
+          "metricoolId": 489273321
+        },
+        {
+          "date": "2027-01-03",
+          "slot": "07:00",
+          "network": "facebook",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2027-01-03.mp4",
+          "transit": "Venus square Jupiter",
+          "metricoolId": 489273333
+        },
+        {
+          "date": "2027-01-03",
+          "slot": "07:00",
+          "network": "tiktok",
+          "kind": "today's sky",
+          "format": "photo Reel",
+          "media": "reels-photo/2027-01-03.mp4",
+          "transit": "Venus square Jupiter",
+          "metricoolId": 489273347
+        },
+        {
+          "date": "2027-01-03",
+          "slot": "18:00",
+          "network": "facebook",
+          "kind": "pillar",
+          "format": "photo card",
+          "media": "pillars-photo/2027-01-03.png",
+          "pillar": "sign spotlight (Capricorn)",
+          "metricoolId": 489273372
+        }
+      ]
     }
   ],
   "events": [
