@@ -3033,6 +3033,36 @@
           "metricoolId": 489273372
         }
       ]
+    },
+    {
+      "date": "2027-01-01",
+      "type": "review",
+      "week": "2026-12-26 to 2027-01-01",
+      "networks": [
+        "facebook",
+        "instagram",
+        "tiktok"
+      ],
+      "status": "Week 12 Friday review. Review-only run: nothing posted, scheduled or changed; no ad, budget or campaign touched. Metricool, Meta Ads and GitHub connectors worked. Instagram still DISCONNECTED from brand 7442919 in Metricool (brand lists only facebookData and tiktokData, no instagramData handle; fourth review week down) and the Dec 28 batch held all 14 IG posts for the week, so Instagram has no data and published nothing. Umami not reachable (website analytics live on Daniel's computer; a scheduled cloud run has no device bridge). MailerLite still not wired to a Tideglyph list, so email metrics skipped per method. No numbers invented; where Metricool exposes nothing (Instagram all week, TikTok reach/saves/profile visits per post) it is reported as unmeasurable, not zero.",
+      "keyFinding": "TikTok is carrying organic reach almost alone again. 6 sky Reels drew 810 views (avg 135/video), the only real audience signal this week. Facebook reels managed 203 video views but 125 of those came from a single Dec 30 post; the other five sat at 7 to 22. Facebook pillars were completely dark (reach 0, reactions 0, shares 0, comments 0, link clicks 0 on all six). The standout was the Dec 30 today's-sky headline 'The Sun meets Saturn at its sharpest today', which topped BOTH TikTok (164 views) and Facebook reels (125 views) with the same sharp, concrete image of an ongoing transit. Followers flat (FB 2, TikTok 9, zero new all week). The Tideglyph Meta campaign is now paused ~37 days, so paid /chart traffic is still off.",
+      "numbers": {
+        "window": "Measured Dec 26-31. The Jan 1 07:00 Reels were too fresh for stats at run time (16:42) and the Jan 1 18:00 FB pillar had not fired yet.",
+        "tiktok": "6 videos with data (sky Reels, 07:00): 810 views total (Dec26 134, Dec27 145, Dec28 141, Dec29 144, Dec30 164, Dec31 82), avg ~135/video; 10 likes total; 0 comments; 0 shares. Reach and Saves null (Metricool exposes neither per post for these), so (shares+saves)/view not computable. Account-level: followers 9 (flat), 0 new followers all week, profile views 0/unreported.",
+        "facebook_reels": "6 sky Reels: 203 video views total (Dec26 21, Dec27 22, Dec28 7, Dec29 21, Dec30 125, Dec31 7); 0 likes, 0 actions; reel reach reported 0 on all (FB underreports reel reach for a 2-follower page). Dec 30 (125) is an outlier, ~6x the next best, on the same 'at its sharpest' headline that topped TikTok.",
+        "facebook_pillars": "6 feed pillars (one in twelve, sign spotlight Capricorn, what the free chart shows, don't know your birth time, privacy, the journal): reach 0, reactions 0, shares 0, comments 0, link clicks 0 on ALL six. Fully dark, same as prior weeks.",
+        "instagram": "NO DATA. Brand 7442919 still lists no instagramData handle (fourth week) and the Dec 28 batch held all 14 IG posts, so Instagram published nothing and returns nothing. Unmeasurable, not zero.",
+        "followers": "Facebook 2 (flat), TikTok 9 (flat), 0 new on both all week."
+      },
+      "ranking": "Requested metric (saves+shares per reach, IG+FB) is NOT computable this week: Instagram has no data (disconnected and held); Facebook exposes no saves in Metricool, every post had 0 shares, and reach reports 0 on every post, so the ratio is 0/0 everywhere. Ranked instead on the only available signal, views on the identical sky headlines (TikTok + FB reel video views). Best hook: 'The Sun meets Saturn at its sharpest today' (Dec 30) - TikTok 164 (week high) AND FB reel 125 (week high, about 6x the next best). It names the planets and gives one sharp, concrete image of an ongoing transit at a peak, rather than restating it. Weakest hook: 'Mercury and Saturn rub against each other as the year ends' (Dec 31) - TikTok 82 (week low), FB reel 7; partly New Year's Eve timing, but also a vaguer image ('rub against each other') than the sharp-angle framing that won. The two mid-week Sun-Saturn lines 'the keeper of limits' (Dec 28, 141) and 'hold their standoff another day' (Dec 29, 144) were near-duplicates and sat mid-pack.",
+      "tiktokFormatTest": "Concluded 27 Nov 2026, verdict KEEP REELS, already recorded in the RUNBOOK TikTok format-test section. Nothing to compute or write this run. The 12 to 25 Nov test window and its 20 and 27 Nov read-out dates are long past; TikTok has run the single 07:00 sky Reel per day since 26 Nov, as the verdict directs, and did so again this week.",
+      "meta": "Account 1642736234081287. Tideglyph campaign 'TG | Big three | Traffic | Nov 2026' (120250988937760507) PAUSED, stop_time 2026-11-25, daily budget ZAR71. This week (Dec 26 to Jan 1): R0.00 spend, 0 impressions, 0 landing-page views. Paid /chart traffic off ~37 days. The account's other campaigns are TablePics, not Tideglyph, and also spent R0 this week (one, 'TP | Year-end | Traffic | Nov 2026', shows effective_status ACTIVE but its stop_time was 2026-11-30 and it spent/served nothing). Report only, no ad changed.",
+      "umami": "Not reachable this run. Scheduled cloud session has no device bridge to Daniel's computer, where the Umami tools live, so /chart visitors by utm_source, form-start and chart-shown counts could not be pulled. Same as prior weeks.",
+      "oneChange": "For next Monday's batch: when a slow transit spans several days, give each day a distinct concrete image and a distinct journal question instead of restating the same frame. Reason: this week the Sun-Saturn transit ran Dec 28 to 30 and the two near-duplicate middle lines ('the keeper of limits' 141, 'hold their standoff another day' 144) sat mid-pack, while Dec 30 reframed the SAME transit as 'at its sharpest today' and jumped to the week's top on both TikTok (164) and FB reels (125, versus 7 to 22 on the other days). Same sky, sharper and fresher image = markedly more reach. TikTok is the only channel with real reach right now (810 views versus 203 FB reel views, with FB pillars and Instagram dark), so hook freshness across repeated transits is the main lever the batch controls. This sharpens last week's concrete-image rule: the failure mode now is repetition within a multi-day transit, not abstraction.",
+      "reportOnlyFlags": [
+        "Reconnect Instagram to brand 7442919 in Metricool (fourth straight week disconnected; the brand lists no instagramData handle). Instagram is Tideglyph's best organic-reach lever and it is fully dark while disconnected.",
+        "Tideglyph Meta ad set has been paused ~37 days, so paid /chart traffic is still off. Daniel's decision whether to relaunch; no ad changed in this run.",
+        "TikTok business verification / bio link still not confirmed live; captions still use plain 'Find your big three: tideglyph.com/chart' with no clickable link."
+      ]
     }
   ],
   "events": [
